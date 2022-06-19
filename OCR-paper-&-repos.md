@@ -1,5 +1,5 @@
 __Object Recognition Models__ \
-_Summary repo_ [link](https://github.com/hikopensource/DAVAR-Lab-OCR) |
+_Summary repo_ [link](https://github.com/hikopensource/DAVAR-Lab-OCR) 
 - CRNN | [paper](https://arxiv.org/pdf/1507.05717.pdf) | [code](https://github.com/hikopensource/DAVAR-Lab-OCR/tree/main/demo/text_recognition/__base__)
 - ACE | [paper](https://arxiv.org/pdf/1904.08364.pdf) | [code](https://github.com/summerlvsong/Aggregation-Cross-Entropy) | [code1](https://github.com/hikopensource/DAVAR-Lab-OCR/tree/main/demo/text_recognition/ace)
 - TPAMI | [paper](https://arxiv.org/pdf/1904.01906v4.pdf) | [code](https://github.com/clovaai/deep-text-recognition-benchmark)
