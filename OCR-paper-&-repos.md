@@ -1,4 +1,5 @@
-__Object Recognition Models__
+__Object Recognition Models__ \
+_Summary repo_ [link](https://github.com/hikopensource/DAVAR-Lab-OCR) |
 - CRNN | [paper](https://arxiv.org/pdf/1507.05717.pdf) | [code](https://github.com/hikopensource/DAVAR-Lab-OCR/tree/main/demo/text_recognition/__base__)
 - ACE | [paper](https://arxiv.org/pdf/1904.08364.pdf) | [code](https://github.com/summerlvsong/Aggregation-Cross-Entropy) | [code1](https://github.com/hikopensource/DAVAR-Lab-OCR/tree/main/demo/text_recognition/ace)
 - TPAMI | [paper](https://arxiv.org/pdf/1904.01906v4.pdf) | [code](https://github.com/clovaai/deep-text-recognition-benchmark)
@@ -6,7 +7,7 @@ __Object Recognition Models__
 - RF-Learning | [paper](https://arxiv.org/pdf/2105.06229.pdf) | [code](https://github.com/hikopensource/DAVAR-Lab-OCR/tree/main/demo/text_recognition/rflearning)
 
 __E2E OCR Models__ \
-_Summary repo_ [link](https://github.com/hikopensource/DAVAR-Lab-OCR) | [link](https://github.com/cs-chan/Total-Text-Dataset) 
+_Summary repo_ [link](https://github.com/cs-chan/Total-Text-Dataset) 
 - BoundayE2E | [paper](https://arxiv.org/pdf/1911.09550.pdf)
 - MANGO | [paper](https://arxiv.org/pdf/2012.04350.pdf)
 - Text Perceptron | [paper](https://arxiv.org/pdf/2002.06820.pdf)
