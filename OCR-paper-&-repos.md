@@ -5,8 +5,8 @@ __Object Recognition Models__
 - SPIN | [paper](https://arxiv.org/pdf/2005.13117.pdf) | [code](https://github.com/hikopensource/DAVAR-Lab-OCR/tree/main/demo/text_recognition/spin)
 - RF-Learning | [paper](https://arxiv.org/pdf/2105.06229.pdf) | [code](https://github.com/hikopensource/DAVAR-Lab-OCR/tree/main/demo/text_recognition/rflearning)
 
-__E2E OCR Models__
-_Summary repo_ [link](https://github.com/hikopensource/DAVAR-Lab-OCR) | [link](https://github.com/cs-chan/Total-Text-Dataset) \
+__E2E OCR Models__ \
+_Summary repo_ [link](https://github.com/hikopensource/DAVAR-Lab-OCR) | [link](https://github.com/cs-chan/Total-Text-Dataset) 
 - BoundayE2E | [paper](https://arxiv.org/pdf/1911.09550.pdf)
 - MANGO | [paper](https://arxiv.org/pdf/2012.04350.pdf)
 - Text Perceptron | [paper](https://arxiv.org/pdf/2002.06820.pdf)
