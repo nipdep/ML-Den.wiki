@@ -8,6 +8,8 @@ _Summary repo_ [link](https://github.com/hikopensource/DAVAR-Lab-OCR)
 
 __E2E OCR Models__ \
 _Summary repo_ [link](https://github.com/cs-chan/Total-Text-Dataset) 
+_Keras Detection model repo_ [link](https://github.com/mvoelk/ssd_detectors)
+__SegLink model__ [paper](https://arxiv.org/pdf/1703.06520.pdf) [code](https://github.com/bgshih/seglink/blob/master/tool/create_datasets.py)
 - BoundayE2E | [paper](https://arxiv.org/pdf/1911.09550.pdf)
 - MANGO | [paper](https://arxiv.org/pdf/2012.04350.pdf)
 - Text Perceptron | [paper](https://arxiv.org/pdf/2002.06820.pdf)
