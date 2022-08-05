@@ -2,6 +2,7 @@
 ## Model security & reliability analysis
 - [MindSpore](https://www.mindspore.cn/mindarmour/docs/en/master/fault_injection.html) | library for model security, privacy and reliability analysis
 - [Aequitas](https://github.com/dssg/aequitas) | Model bias & fairness analysis toolkit
+- [AIF360](https://github.com/Trusted-AI/AIF360) | Library with fairness analysing and bias mitigation algorithms
 
 ## Drift analysis
 - [Whylog](https://whylogs.readthedocs.io/en/latest/examples.html) | library with various drift analysis techniques
