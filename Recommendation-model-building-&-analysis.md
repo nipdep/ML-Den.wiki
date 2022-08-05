@@ -7,3 +7,4 @@
 - [LibReco](https://github.com/massquantity/LibRecommender) | easy to use & deploy rec. library with intrinsic hybrid model support. 
 - [t-recs](https://github.com/elucherini/t-recs) | recommendation model impact analysis
 - [POLARA](https://github.com/evfro/polara) | recommendation model deep analysis based on the feedback polarity
+- [REXMEX](https://github.com/AstraZeneca/rexmex) | recommendation model evaluation advance metrics library
