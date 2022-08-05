@@ -5,3 +5,4 @@
 - [TF-Recommender](https://www.tensorflow.org/recommenders) | TF2 based deep recommendation library
 - [RecoGym](https://github.com/criteo-research/reco-gym) | RL based recommendation model training and building library
 - [LibReco](https://github.com/massquantity/LibRecommender) | easy to use & deploy rec. library with intrinsic hybrid model support. 
+- [t-recs](https://github.com/elucherini/t-recs) | recommendation model impact analysis
